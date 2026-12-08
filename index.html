@@ -1,137 +1,18 @@
-<!DOCTYPE html>
-<html lang="zh-TW">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>🎄 釜山親子聖誕五日</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#ffffff;font-family:'Noto Sans TC',sans-serif;-webkit-font-smoothing:antialiased}
-.hv1:hover{color:#25313d !important}
-.hv2:hover{color:#3d6b8f !important;border-color:#3d6b8f !important}
-.hv3:hover{text-decoration:underline !important}
-.wrap{max-width:680px;margin:0 auto;padding:24px 20px 64px}
-.hero{background:#25313d;color:#fff;padding:44px 24px 36px;text-align:center}
-.dhead{display:flex;gap:18px;padding:18px 0;cursor:pointer;user-select:none;align-items:flex-start}
-.dnum{width:48px;flex-shrink:0;text-align:center}
-.dbody{padding:2px 0 20px 66px}
-.drow{border-top:1px solid #eef1f4;display:flex;gap:14px;padding:8px 0;align-items:flex-start}
-.dtime{flex:0 0 92px;font-weight:700;color:#2b6a8f;font-size:12.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.dtext{flex:1;min-width:0;font-size:13.5px;color:#4a5866;line-height:1.65;word-break:break-word}
-.note{font-size:12.5px;color:#a07830;background:#fbf5e9;border-radius:10px;padding:11px 14px;line-height:1.75;margin:14px 0 0}
-.warn{font-size:12.5px;color:#a3453c;background:#fbeeec;border-radius:10px;padding:11px 14px;line-height:1.75;margin:14px 0 0}
-.li{display:flex;gap:12px;align-items:flex-start}
-.li span{flex-shrink:0;font-size:16px}
-.li p{font-size:13.5px;color:#61707f;line-height:1.7;margin:0}
-.k{color:#25313d;font-weight:700}
-@media(max-width:560px){
-  .wrap{padding-left:14px;padding-right:14px}
-  .hero{padding:36px 18px 30px}
-  .dhead{gap:12px;padding:16px 0}
-  .dnum{width:40px}
-  .dbody{padding-left:12px;border-left:2px solid #eef1f4;margin-left:6px}
-  .drow{gap:10px;padding:9px 0}
-  .dtime{flex:0 0 66px;font-size:12px}
-  .dtext{font-size:13px;line-height:1.7}
-}
-
-body{color:#25313d;line-height:1.75}
-.wrap{max-width:900px}.hero p{margin:6px 0}.hero h1{font-size:clamp(26px,5vw,36px);margin:8px 0}
-nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #e2e8ed;z-index:2;overflow:auto}
-nav div{display:flex;gap:22px;max-width:900px;margin:auto;padding:12px 20px;white-space:nowrap}
-a{color:#28658b;text-underline-offset:3px}nav a{text-decoration:none;font-size:14px}
-section{scroll-margin-top:75px;margin-top:34px}h2{font-size:22px;border-bottom:2px solid #25313d;padding-bottom:8px}
-h3{font-size:18px;margin-bottom:8px}.tag{display:inline-block;padding:2px 9px;border-radius:6px;background:#e9f2f7;color:#285c79;font-size:14px;margin:2px}
-.pending{background:#fbf0d8;color:#805e20}.confirmed{background:#e6f3eb;color:#286342}
-.note,.warn{font-size:15px}.card,details{border:1px solid #dde5eb;border-radius:12px;padding:16px 20px;margin:12px 0;background:#fff}
-summary{cursor:pointer;font-weight:700;font-size:17px}summary small{display:block;font-weight:400;color:#61707f;font-size:14px;margin-top:4px}
-table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 8px;border-bottom:1px solid #e4eaef;vertical-align:top}th{color:#285c79}td:first-child{width:100px}
-button{font:inherit;background:#e9f2f7;border:1px solid #b6cbd9;border-radius:8px;padding:7px 14px;color:#285c79;cursor:pointer}
-ul{padding-left:22px}li{margin:7px 0}.muted{color:#61707f;font-size:14px}footer{margin-top:36px;border-top:1px solid #dde5eb;padding-top:20px;font-size:14px;color:#61707f}
-@media(max-width:560px){.card,details{padding:14px 12px}td:first-child{width:74px}th,td{padding:10px 5px}table{font-size:14px}.hero{padding:30px 16px}}
-@media print{nav,button{display:none}.hero{background:white;color:#25313d}details{break-inside:avoid}}
-
-html{scroll-behavior:smooth}
-.back-to-top{position:fixed;right:16px;bottom:calc(20px + env(safe-area-inset-bottom, 0px));z-index:10;display:flex;align-items:center;justify-content:center;min-width:64px;min-height:48px;padding:0 12px;border-radius:24px;background:#25313d;color:#fff;text-decoration:none;font-size:14px;font-weight:700;box-shadow:0 3px 12px #0003}
-.back-to-top:hover{background:#28658b}
-.back-to-top:focus-visible{outline:3px solid #d8a344;outline-offset:4px}
-footer{padding-bottom:76px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.back-to-top{display:none}}
-
-/* Christmas theme */
-:root{--pine:#123d32;--wine:#8f263d;--gold:#ceab64;--ink:#243c35}
-body{background:#f4f6f3;color:var(--ink)}
-.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#102e27,#194f40 60%,#14372f);border-bottom:4px solid var(--gold);padding:38px 20px 30px}
-.hero::after{content:"";position:absolute;inset:12px;border:1px solid #ceab6460;border-radius:12px;pointer-events:none;z-index:-1}
-.hero>div:not(.snowfall){font-size:13px;letter-spacing:.12em;color:#e5ce9b}
-.hero h1{color:#fff8e7;letter-spacing:.035em;text-shadow:0 2px 14px #0003}
-.hero p{color:#e0ebe4}
-.festive-stars{display:block;color:#edcf82;font-size:21px;letter-spacing:18px;padding-left:18px;margin-bottom:7px;animation:star-glow 3s ease-in-out infinite}
-nav{background:#fffcf5;border-bottom:1px solid #d9c9a7}
-nav a{color:var(--pine);font-weight:700;border-radius:6px;padding:3px 6px}
-nav a:hover{background:#f1e5cf;color:var(--wine)}
-h2{color:var(--pine);border-color:var(--gold)}
-a{color:#8b2940}
-.card,details{border-color:#dbdfd5;box-shadow:0 3px 14px #123d3205}
-details.day{border-left:5px solid var(--pine);transition:border-color .2s,box-shadow .2s}
-details.day:nth-of-type(even){border-left-color:var(--wine)}
-details.day[open]{border-color:#b6c5b7;border-left-color:var(--gold);box-shadow:0 5px 22px #123d320b}
-summary{color:var(--pine)}summary::marker{color:var(--wine)}
-summary small{color:#617069}
-th{color:var(--pine)}th,td{border-bottom-color:#e5e9e0}
-.tag.confirmed{background:#e1eee4;color:#245237}.tag.pending{background:#f5e9d0;color:#78561b}
-.note{background:#faf0db;color:#73531d}.warn{background:#f8e9e9;color:#862d3b}
-button{background:var(--pine);border-color:var(--pine);color:#fffaf0}
-button:hover{background:#205b47}
-button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c59c4b;outline-offset:4px}
-.back-to-top{background:var(--wine);border:1px solid #c78a91;box-shadow:0 4px 16px #54203226}
-.back-to-top:hover{background:#6e1d30}
-.motion-toggle{position:relative;z-index:1;margin-top:12px;background:transparent;border:1px solid #a6bb9f;color:#f6edda;font-size:14px;padding:5px 13px;border-radius:20px}
-.motion-toggle:hover{background:#ffffff15}
-.snowfall{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
-.snowfall i{position:absolute;top:-12px;left:var(--x);width:var(--size);height:var(--size);border-radius:50%;background:#fff;opacity:0;animation:snowfall var(--duration) linear infinite;animation-delay:var(--delay)}
-@keyframes snowfall{0%{transform:translate3d(0,-10px,0);opacity:0}10%{opacity:.65}85%{opacity:.5}100%{transform:translate3d(28px,330px,0);opacity:0}}
-@keyframes star-glow{0%,100%{opacity:.7}50%{opacity:1;text-shadow:0 0 12px #e8bd65aa}}
-body.motion-off .snowfall i,body.motion-off .festive-stars{animation:none}
-body.motion-off .snowfall{display:none}
-@media(prefers-reduced-motion:reduce){.snowfall{display:none}.festive-stars{animation:none}details.day{transition:none}}
-@media(max-width:560px){.hero{padding:30px 16px 24px}.hero p{font-size:14px}.hero>div:not(.snowfall){font-size:12px;letter-spacing:.07em}nav div{gap:10px}.wrap{padding-top:16px}}
-@media print{body{background:white}.hero{background:white;border-color:#777}.hero h1,.hero p,.hero>div:not(.snowfall){color:#222}.snowfall,.festive-stars,.motion-toggle{display:none}details{box-shadow:none}}
-.budget-overview{border-top:4px solid var(--gold)}.budget-overview p{margin:6px 0}.budget-total{font-size:clamp(32px,7vw,44px);font-weight:900;color:var(--wine);font-variant-numeric:tabular-nums}.budget-table caption{text-align:left;font-size:14px;color:#617069;padding:12px 0}.budget-table th:first-child{width:auto}.budget-table td:last-child,.budget-table thead th:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.budget-subtotal{background:#e1eee4;font-weight:700}.budget-table tfoot{background:#f8e9e9;font-weight:900}.budget-table tfoot td{color:var(--wine)}
-</style>
-</head>
-<body id="top">
-<header class="hero"><div class="snowfall" aria-hidden="true"><i style="--x:4%;--size:3px;--duration:7s;--delay:-0s"></i><i style="--x:33%;--size:4px;--duration:8s;--delay:-0.73s"></i><i style="--x:62%;--size:5px;--duration:9s;--delay:-1.46s"></i><i style="--x:91%;--size:6px;--duration:10s;--delay:-2.19s"></i><i style="--x:20%;--size:3px;--duration:11s;--delay:-2.92s"></i><i style="--x:49%;--size:4px;--duration:12s;--delay:-3.65s"></i><i style="--x:78%;--size:5px;--duration:7s;--delay:-4.38s"></i><i style="--x:7%;--size:6px;--duration:8s;--delay:-5.109999999999999s"></i><i style="--x:36%;--size:3px;--duration:9s;--delay:-5.84s"></i><i style="--x:65%;--size:4px;--duration:10s;--delay:-6.57s"></i><i style="--x:94%;--size:5px;--duration:11s;--delay:-7.3s"></i><i style="--x:23%;--size:6px;--duration:12s;--delay:-8.03s"></i><i style="--x:52%;--size:3px;--duration:7s;--delay:-8.76s"></i><i style="--x:81%;--size:4px;--duration:8s;--delay:-9.49s"></i><i style="--x:10%;--size:5px;--duration:9s;--delay:-10.219999999999999s"></i><i style="--x:39%;--size:6px;--duration:10s;--delay:-10.95s"></i></div><span class="festive-stars" aria-hidden="true">✦ ✧ ✦</span><div>BUSAN · 2026.12.24–12.28 · 4 NIGHTS</div><h1>釜山親子聖誕五日</h1><p>2 大 2 小｜5 歲・110 cm／3 歲・90 cm</p><p>三大必去：Luge・海岸列車・遊艇煙火</p><button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="true">暫停動畫</button></header>
-<nav aria-label="主要導覽"><div><a href="#day-01">12/24</a><a href="#day-02">12/25</a><a href="#day-03">12/26</a><a href="#day-04">12/27</a><a href="#day-05">12/28</a><a href="#budget">預算</a><a href="#stay">住宿・備忘</a></div></nav>
-<main class="wrap">
-<p><span class="tag confirmed">日期・成員・機票已確認</span><span class="tag pending">住宿已定・12/27 天空膠囊已訂</span></p>
-<section id="schedule"><h2>每日行程・用餐・交通</h2><p class="muted">展開日期查看當天安排。餐廳皆為候選；辣度、兒童椅、節慶營業時間待確認。交通便利優先，不排斥自駕。</p><button id="toggle-days" type="button">全部展開</button><details class="day" id="day-01" open><summary>12/24（四）｜抵達與入住<small>桃園 → 釜山 → 飯店晚餐</small></summary><table><tbody><tr><th scope="row">午餐</th><td>桃園機場簡餐，先完成報到再用餐。</td></tr><tr><th scope="row">14:50 → 17:55</th><td><strong>JX902｜TPE → PUS，已訂。</strong>時間為當地時間。</td></tr><tr><th scope="row">交通</th><td>機場接送直達 Haeundae Ocean Family 為優先方案，尚未預約；需兩張適齡安全座椅與推車／行李空間。</td></tr><tr><th scope="row">晚餐</th><td>抵達住宿後以<strong>海雲台站／Gunam-ro 步行圈</strong>簡單用餐為主，不預排需要訂位的餐廳；若航班延誤，可直接外帶或便利商店補給，避免第一晚太趕。</td></tr><tr><th scope="row">住宿</th><td>Haeundae Ocean Family，第 1 晚。暫選未訂，入住後休息，不排景點。</td></tr></tbody></table></details><details class="day" id="day-02"><summary>12/25（五）｜聖誕遊艇煙火<small>海雲台輕鬆活動 → 湯飯・咖啡 → 午睡 → 廣安里 → All Sunday Bagel → 遊艇</small></summary><table><tbody>
-<tr><th scope="row">上午</th><td>早餐後輕鬆逛海雲台海灘／Gunam-ro；住宿距離海灘約 5 分鐘、海雲台站約 300 公尺，上午不排遠程景點。</td></tr>
-<tr><th scope="row">午餐</th><td><a href="https://map.naver.com/p/search/%EB%B0%80%EC%96%91%EC%88%9C%EB%8C%80%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EB%B6%80%EC%82%B0%EB%B3%B8%EC%A0%90">密陽豬肉湯飯</a>：豬肉湯飯、白切豬肉；要求辣醬另放。餐後買咖啡，再回住宿午睡。</td></tr>
-<tr><th scope="row">咖啡</th><td><a href="https://map.naver.com/p/search/%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%97%AD%EC%A0%90"><strong>10% Coffee 海雲台站店｜텐퍼센트커피 해운대역점</strong></a>：午餐後預留約 20–30 分鐘，外帶為主，不延誤孩子午睡。聖誕節營業時間待確認。</td></tr>
-<tr><th scope="row">下午</th><td>先保留午睡；電影殿堂 Christmas Village Busan <strong>2026 場次待公告</strong>，若舉辦且船班銜接得上，午睡後短逛約 45–60 分鐘。遊艇為必去，時間不足就省略市集。</td></tr>
-<tr><th scope="row">交通</th><td>海雲台 → Centum（若逛市集）→ 廣安里 → 廣安里海洋休閒運動中心（광안해변로54번길 222）→ 住宿。跨區優先預約車並確認兒童座椅；至少出航前 25 分鐘報到。</td></tr>
-<tr><th scope="row">晚餐</th><td>依 Yacht Holic 最終船班安排廣安里或 Centum 提早用餐；避免為了指定餐廳折返。若孩子較累，以簡單熟食為優先。</td></tr>
-<tr><th scope="row">遊艇前點心</th><td><a href="https://map.naver.com/p/search/%EC%98%AC%EC%84%A0%EB%8D%B0%EC%9D%B4%20%EA%B4%91%EC%95%88%EC%A0%90"><strong>All Sunday Bagel 廣安店｜올선데이 광안점</strong></a>：順路停留約 20–30 分鐘，以外帶貝果／隔天早餐為主；熱門口味可能提早售完，聖誕節營業時間待確認。</td></tr>
-<tr><th scope="row">晚上必去</th><td><strong>Yacht Holic 遊艇夜景＋煙火</strong>：優先預約較早且明確含煙火的夜間班次，航程約 50 分鐘。備防風外套、帽子、手套，訂前確認 90 cm 孩子適用救生衣與室內避風座位。</td></tr>
-<tr><th scope="row">住宿・備案</th><td>遊艇結束直接叫車回海雲台。若天候不適合，優先詢問改至 12/26 或 12/27，並配合空位與餐廳調整。</td></tr>
-</tbody></table></details><details class="day" id="day-03"><summary>12/26（六）｜Luge 重點日<small>機張 Luge → 定食 → 飯店休息 → 韓牛</small></summary><table><tbody><tr><th scope="row">交通</th><td>半日／一日預約車與自駕待比較；確認兒童座椅。推車與外套可隨車放置。</td></tr><tr><th scope="row">上午</th><td><strong>Skyline Luge</strong>：兩位大人各帶一位孩子共乘。5 歲／110 cm 仍未達獨立駕駛年齡；以現場判定為準。票券未購。</td></tr><tr><th scope="row">午餐</th><td><a href="https://map.naver.com/p/search/%EC%A0%95%ED%95%B4%EB%8B%B4%20%EB%A1%AF%EB%8D%B0%EC%95%84%EC%9A%B8%EB%A0%9B%20%EB%8F%99%EB%B6%80%EC%82%B0">正海談・樂天 Outlet 東釜山店 3 樓</a>：牛肉烤肉定食，避開辣炒章魚；久候改同館餐飲區。</td></tr><tr><th scope="row">下午</th><td>回飯店午睡、室內遊戲，戶外溫水池視天候使用。龍宮寺僅作體力充足時的順路候選。</td></tr><tr><th scope="row">晚餐</th><td><a href="https://map.naver.com/p/search/%EA%B1%B0%EB%8C%80%EA%B0%88%EB%B9%84%20%ED%95%B4%EC%9A%B4%EB%8C%80">巨大烤肉 거대갈비</a>：建議 17:30–18:00，原味牛肉、白飯；分店與兒童椅待確認，尚未訂位。</td></tr><tr><th scope="row">備案</th><td>強風、大雨或雷電可能停駛；12/27 上午已有固定膠囊預約，不直接整日互換。若 Luge 需調整，先確認其他可用時段並保留膠囊訂單。Haeundae Ocean Family 第 3 晚。</td></tr></tbody></table></details><details class="day" id="day-04"><summary>12/27（日）｜已訂天空膠囊・海岸列車<small>青沙浦 08:30–09:00 入場 → 天空膠囊至尾浦 → 海岸列車 → 午餐・採買</small></summary><table><tbody>
-<tr><th scope="row">早餐・出發</th><td>前一晚備好早餐，約 07:30–07:45 從住宿出發（規劃目標，依當日路況調整）。這天較早，優先預約有兩張適齡座椅的車直達<strong>青沙浦站</strong>；若搭大眾運輸，前一天先查首班與轉乘，避免趕不上。</td></tr>
-<tr><th scope="row">08:10–08:15</th><td>建議抵達青沙浦站，預留上洗手間、找入口與排隊時間；這是行程緩衝目標，實際報到要求以電子票為準。先備妥手機乘車券並離線保存。</td></tr>
-<tr><th scope="row">08:30–09:00</th><td><span class="tag confirmed">已訂・已付款</span><strong>天空膠囊 Sky Capsule｜青沙浦 → 尾浦，單程四人一車。</strong>訂單日期：2026/12/27（日），第 1 時段 08:30–09:00 入場；此為入場區間，不是固定 08:30 發車。車程約 30 分鐘，實際抵達依排隊與搭乘時間。已付 <strong>₩60,000</strong>（信用卡；2026/11/24 依使用者訂單截圖登錄），不含海岸列車票。</td></tr>
-<tr><th scope="row">約 09:30–11:30</th><td><strong>必去｜海岸列車 Beach Train</strong>：膠囊抵達尾浦後，再搭尾浦 → 松亭，短暫停留後搭回尾浦。列車票尚未購買，另選適用兩次搭乘票；預留重新排隊時間，不預設與膠囊無縫轉乘。若候車較久，縮短松亭停留，保留午餐與午睡。</td></tr>
-<tr><th scope="row">午餐</th><td><a href="https://map.naver.com/p/search/%EC%86%8D%EC%94%A8%EC%9B%90%ED%95%9C%20%EB%8C%80%EA%B5%AC%ED%83%95%20%EB%AF%B8%ED%8F%AC%EB%B3%B8%EC%A0%90">속씨원한 대구탕 尾浦本店</a>：列車回到尾浦後吃鱈魚湯、蛋捲、白飯，要求不加辣椒並留意魚刺。</td></tr>
-<tr><th scope="row">13:00–15:00</th><td>回 Haeundae Ocean Family 午睡，醒來後安排主要伴手禮採買，晚間裝入托運行李。</td></tr>
-<tr><th scope="row">下午交通</th><td>早上先到青沙浦搭已訂膠囊，結束於尾浦；海岸列車來回後在尾浦午餐，步行或短程叫車回住宿。下午以海雲台附近採買為主。</td></tr>
-<tr><th scope="row">晚餐</th><td><a href="https://map.naver.com/p/search/%ED%95%B4%EB%A7%88%EB%81%BC%20%EA%B0%84%EC%9E%A5%EA%B2%8C%EC%9E%A5"><strong>HAEMAKKI 醬蟹 해마끼 간장게장</strong></a>：暫排 17:30–18:00 用餐。大人吃醬蟹，孩子選全熟不辣餐點，兒童椅待確認。若遊艇由 12/25 改期至今天，再配合船班調整用餐。</td></tr>
-<tr><th scope="row">天候備案</th><td>今天保留為 12/25 遊艇的改期候選。列車一般雨天照常，極端天候可能停駛。Haeundae Ocean Family 第 4 晚，返房整理行李。</td></tr>
-</tbody></table></details><details class="day" id="day-05"><summary>12/28（一）｜補買與返台<small>早餐 → 機場 → 桃園</small></summary><table><tbody><tr><th scope="row">早上</th><td>早餐、退房。僅在附近店家已開且時間充足時補買 20–30 分鐘；不可壓縮機場時間。</td></tr><tr><th scope="row">交通</th><td>預約接送為優先，尚未安排。離店時間依路況倒推，<strong>暫以 09:30 抵達金海機場為目標。</strong></td></tr><tr><th scope="row">午餐</th><td>機場提早用餐：先評估報到、通關與登機時間，不足則輕食，不排市區餐廳。</td></tr><tr><th scope="row">12:30 → 14:15</th><td><strong>JX901｜PUS → TPE，已訂。</strong>時間為當地時間。</td></tr><tr><th scope="row">晚餐</th><td>返台後自行安排。</td></tr></tbody></table></details></section>
-<section id="budget" aria-labelledby="budget-title">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#153f35"><title>釜山親子聖誕五日｜隨身行程</title><style>:root{--pine:#173f36;--ink:#213b34;--red:#873246;--muted:#546960;--gold:#c29e5e;--line:#d8ded3;--paper:#fcfbf6;font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;color:var(--ink);background:var(--paper);font-size:16px;line-height:1.55}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}a{color:var(--red);text-underline-offset:3px}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b36221;outline-offset:2px}main,.mast,.dates,footer{max-width:760px;margin:auto}header{background:var(--pine);color:#fffcf2;border-bottom:3px solid var(--gold);overflow:hidden}.mast{display:flex;position:relative;align-items:center;justify-content:space-between;padding:18px 22px}.mast h1{margin:3px 0;font-size:clamp(23px,4vw,34px);letter-spacing:.02em}.mast p{margin:0;color:#e8e4d6;font-size:14px}.kicker,.eyebrow,.stamp{font-size:12px;letter-spacing:.14em;font-weight:750}.kicker,.orn,.snow{color:#edd49d}.orn{font:60px Georgia,serif;line-height:1;padding-right:12px}.snow{position:absolute;right:15px;top:8px;font-size:12px;animation:drift 6s ease-in-out infinite;pointer-events:none}@keyframes drift{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(7px);opacity:1}}.quiet .snow{animation:none}@media(prefers-reduced-motion:reduce){.snow{animation:none}}
+nav{position:sticky;top:0;z-index:3;background:#fffdf7;border-bottom:1px solid var(--line)}.dates{display:grid;grid-template-columns:repeat(5,1fr);padding:3px 12px;gap:3px}.dates a{min-height:48px;display:grid;place-content:center;text-align:center;text-decoration:none;color:var(--pine);line-height:1.25;border-radius:8px}.dates small{font-size:12px}.dates a[aria-current]{background:var(--pine);color:white}.dates a:hover:not([aria-current]),.short a:hover{background:#eaf0e8}
+main{padding:0 18px 48px}.short{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:9px 0}.short a,.actions a,.actions button,footer button,.top{display:inline-flex;min-height:44px;align-items:center;justify-content:center;text-decoration:none;padding:8px 12px;font-size:15px;font-weight:650;border-radius:8px}.short a{color:var(--pine);background:transparent}.short .home{background:#e6eee4}.day,section,details[id]{scroll-margin-top:70px}h2,h3,p{margin:0}.eyebrow{color:var(--red);margin:12px 0 3px}h2{font-size:clamp(25px,4vw,34px);letter-spacing:.01em}.route{color:var(--muted);margin-bottom:14px}.triprow{display:flex;align-items:center;gap:17px;min-height:55px;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}.triprow span{color:var(--red);font-variant-numeric:tabular-nums}.triprow b{margin-left:auto}.focus{background:#f1f4ec;border:1px solid #ced8c9;border-left:5px solid var(--pine);border-radius:12px;padding:15px 17px}.stamp{color:#486258}.bigtime{font-size:clamp(22px,5.5vw,33px);font-weight:800;line-height:1.25;margin:6px 0 3px;font-variant-numeric:tabular-nums}.focus h3{font-size:19px}.focus p{margin:8px 0 0}.pill{display:inline-block;font-size:13px;font-weight:650;border-radius:5px;padding:2px 7px;margin:4px 5px 0 0}.yes{background:#dbe8da;color:#214b32}.wait{background:#f7e7ca;color:#66470d}.opt{background:#e9e2e7;color:#62374d}.actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.actions .primary{background:var(--pine);color:white}.copy,footer button{background:transparent;border:1px solid #8fa399;color:var(--pine)}.address{display:block;color:var(--muted);font-size:14px;margin-top:5px;overflow-wrap:anywhere}.sectiontitle{display:flex;align-items:baseline;justify-content:space-between;margin:23px 0 4px}.sectiontitle span{color:var(--muted);font-size:13px}
+.timeline{list-style:none;padding:0;margin:0}.timeline li{margin:0;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:650;min-height:44px;padding:11px 0}.stop summary{display:grid;grid-template-columns:minmax(112px,28%) 1fr auto;align-items:baseline;column-gap:8px;position:relative;list-style:none;padding:12px 22px 12px 0}.stop summary::-webkit-details-marker{display:none}.stop summary::after{content:'＋';position:absolute;right:0;color:var(--muted);top:13px}.stop[open] summary::after{content:'−'}.stop .pill{grid-column:2 / -1;justify-self:start}.time{font-size:14px;color:var(--red);font-weight:700;font-variant-numeric:tabular-nums}.stopname{grid-column:2 / -1}.more{padding:0 12px 14px 0;color:#384f46}.more>a,#sources a{display:inline-flex;min-height:44px;align-items:center;margin-inline:5px}.day,#overview{padding-bottom:14px}#resources{margin-top:22px;padding-top:14px;border-top:2px solid var(--gold)}#resources>details{border-bottom:1px solid var(--line);padding:3px 0 5px}#resources summary{color:var(--pine)}#resources p,#resources ul{margin:9px 0}#resources ul{padding-left:22px}#resources li{margin-bottom:6px}#budget h2{font-size:20px}.budget-total{font-weight:800;font-size:25px}.budget-table{border-collapse:collapse;width:100%}.budget-table th,.budget-table td{padding:8px;text-align:left;border-bottom:1px solid var(--line)}.budget-table td{text-align:right}.muted,summary small{color:var(--muted)}summary small{display:block}footer{border-top:1px solid var(--line);padding:16px 20px 85px;display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;color:var(--muted);font-size:13px}.top{position:fixed;z-index:4;right:12px;bottom:max(12px,env(safe-area-inset-bottom));background:var(--pine);color:white;box-shadow:0 2px 8px #14362938}.short{position:relative}#notice:not(:empty){position:fixed;left:12px;bottom:16px;max-width:calc(100% - 105px);background:#143d33;color:white;padding:10px 14px;border-radius:8px;z-index:5}
+@media(max-width:480px){.mast{padding:11px 16px}.dates{padding-inline:6px}main{padding-inline:14px}.stop summary{grid-template-columns:1fr;gap:1px}.stopname,.stop .pill{grid-column:1}.short{gap:2px}.short a{padding-inline:9px}.focus{padding:12px}.triprow{gap:10px}}
+@media print{nav,.short,.actions,.top,#motion,.snow,.orn,#notice{display:none!important}.day[hidden],#overview[hidden]{display:block!important}.day{break-before:page}body{background:white}header{color:black;background:white}.more{color:black}.focus{break-inside:avoid}footer{padding:0}}
+.short{position:sticky;top:54px;z-index:2;background:var(--paper);border-bottom:1px solid var(--line);padding-block:4px}.day,section,details[id]{scroll-margin-top:116px}.short a:first-child{font-weight:800}.stopname{font-weight:680}
+</style></head><body id="top"><header><div class="mast"><div><div class="kicker">BUSAN　／　WINTER 2026</div><h1>釜山親子聖誕五日</h1><p>12.24 — 12.28　·　2 大 2 小</p></div><span class="orn" aria-hidden="true">✧</span><span class="snow" aria-hidden="true">✦　·　✧　·　✦</span></div></header>
+<nav aria-label="行程日期"><div class="dates"><a href="#day-01" data-pick="0"><strong>12/24</strong><small>週四</small></a><a href="#day-02" data-pick="1"><strong>12/25</strong><small>週五</small></a><a href="#day-03" data-pick="2"><strong>12/26</strong><small>週六</small></a><a href="#day-04" data-pick="3"><strong>12/27</strong><small>週日</small></a><a href="#day-05" data-pick="4"><strong>12/28</strong><small>週一</small></a></div></nav>
+<main><div class="short"><a href="#overview" id="today">五日總覽</a><a class="home" href="https://map.kakao.com/link/to/Haeundae%20Ocean%20Family,35.162105,129.160764">↗ 回住宿</a><a href="#resources">旅行備忘</a></div>
+<section id="overview"><p class="eyebrow">TRIP INDEX　／　五日總覽</p><h2>從海雲台出發</h2><p class="route">選一天，查看時間、餐廳與交通。</p><a class="triprow" href="#day-01"><span>12/24</span><strong>抵達釜山</strong><b aria-hidden="true">↗</b></a><a class="triprow" href="#day-02"><span>12/25</span><strong>聖誕節看海</strong><b aria-hidden="true">↗</b></a><a class="triprow" href="#day-03"><span>12/26</span><strong>機張玩 Luge</strong><b aria-hidden="true">↗</b></a><a class="triprow" href="#day-04"><span>12/27</span><strong>青沙浦天空膠囊</strong><b aria-hidden="true">↗</b></a><a class="triprow" href="#day-05"><span>12/28</span><strong>補買與返台</strong><b aria-hidden="true">↗</b></a></section><section class="day" id="day-01" data-date="2026-12-24"><p class="eyebrow">DAY 01　／　12.24（四）</p><h2>抵達釜山</h2><p class="route">桃園機場 → 海雲台</p><div class="focusbox"><article class="focus" data-until="950"><div class="stamp">當日重點</div><div class="bigtime">14:50 桃園起飛</div><h3>JX902｜桃園 → 釜山</h3><span class="pill yes">已訂</span><p>台灣 14:50 起飛，韓國 17:55 抵達。</p></article></div><div class="sectiontitle"><h3>當日時間軸</h3><span>點一站看細節</span></div><ol class="timeline"><li><details class="stop"><summary><span class="time">午餐</span><span class="stopname">桃園機場簡餐</span></summary><div class="more">先完成報到，再安排午餐。</div></details></li><li><details class="stop"><summary><span class="time">14:50 台灣時間</span><span class="stopname">搭 JX902 從桃園出發</span><span class="pill yes">已訂</span></summary><div class="more">17:55 韓國時間抵達釜山金海機場。</div></details></li><li><details class="stop"><summary><span class="time">抵達後</span><span class="stopname">前往海雲台公寓入住</span><span class="pill yes">住宿已定</span></summary><div class="more">機場接送尚未預約；預約車請確認兩張適齡兒童座椅與行李空間。入住方式、時間與房號請查看私人訂單。<div class="actions"><a class="primary" href="https://map.kakao.com/link/to/Haeundae%20Ocean%20Family,35.162105,129.160764">↗ 回住宿</a><button type="button" class="copy" data-copy="부산광역시 해운대구 구남로21번길 6">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 해운대구 구남로21번길 6</small></div></details></li><li><details class="stop"><summary><span class="time">晚餐</span><span class="stopname">Gunam-ro 步行圈簡單吃</span></summary><div class="more">若孩子想休息，可外帶回公寓。</div></details></li></ol></section><section class="day" id="day-02" data-date="2026-12-25"><p class="eyebrow">DAY 02　／　12.25（五）</p><h2>聖誕節看海</h2><p class="route">海雲台 → 廣安里</p><div class="focusbox"><article class="focus" data-until="1440"><div class="stamp">當日重點</div><div class="bigtime">晚上・船班待定</div><h3>Yacht Holic 聖誕遊艇</h3><span class="pill wait">必去・船班與煙火待確認</span><p>目前沒有已確認的出航時間。集合點以最終船票為準。</p><div class="actions"><a class="primary" href="https://naver.me/xaPgIEGQ">↗ 導航到出航中心</a><button type="button" class="copy" data-copy="부산광역시 수영구 광안해변로54번길 222">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 수영구 광안해변로54번길 222</small></article></div><div class="sectiontitle"><h3>當日時間軸</h3><span>點一站看細節</span></div><ol class="timeline"><li><details class="stop"><summary><span class="time">上午</span><span class="stopname">海雲台海邊散步</span></summary><div class="more">從住宿步行到海灘或 Gunam-ro，午餐前不用跨區。</div></details></li><li><details class="stop"><summary><span class="time">午餐</span><span class="stopname">密陽豬肉湯飯</span></summary><div class="more">豬肉湯飯、白切豬肉；辣醬另放。<a class="" href="https://map.naver.com/p/search/%EB%B0%80%EC%96%91%EC%88%9C%EB%8C%80%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EB%B6%80%EC%82%B0%EB%B3%B8%EC%A0%90">查看餐廳地圖</a></div></details></li><li><details class="stop"><summary><span class="time">餐後</span><span class="stopname">10% Coffee 海雲台站店</span></summary><div class="more">外帶預留 20–30 分鐘，回住宿午睡。<a class="" href="https://map.naver.com/p/search/%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%97%AD%EC%A0%90">查看餐廳地圖</a></div></details></li><li><details class="stop"><summary><span class="time">午睡後・可選</span><span class="stopname">電影殿堂聖誕市集</span></summary><div class="more">12/25 是最後一天，11:00–22:00。若船班銜接得上再逛 45–60 分鐘；節慶一般票 ₩14,900。<a class="" href="https://m.ticket.yes24.com/Notice/Detail.aspx?bid=18725">查看 YES24 公告</a></div></details></li><li><details class="stop"><summary><span class="time">晚餐・出航前</span><span class="stopname">廣安里提早吃飯，順路買貝果</span></summary><div class="more">依船班在廣安里或 Centum 吃熟食；All Sunday Bagel 廣安店外帶即可。<a class="" href="https://map.naver.com/p/search/%EC%98%AC%EC%84%A0%EB%8D%B0%EC%9D%B4%20%EA%B4%91%EC%95%88%EC%A0%90">查看餐廳地圖</a></div></details></li><li><details class="stop"><summary><span class="time">晚上・待定</span><span class="stopname">Yacht Holic 遊艇</span><span class="pill wait">必去・船班與煙火待確認</span></summary><div class="more">預留出航前至少 25 分鐘報到；班次、煙火、幼兒救生衣及確切集合點依業者回覆。船班取消可詢問 12/26 或 12/27。<div class="actions"><a class="primary" href="https://naver.me/xaPgIEGQ">↗ 導航到出航中心</a><button type="button" class="copy" data-copy="부산광역시 수영구 광안해변로54번길 222">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 수영구 광안해변로54번길 222</small></div></details></li></ol></section><section class="day" id="day-03" data-date="2026-12-26"><p class="eyebrow">DAY 03　／　12.26（六）</p><h2>機張玩 Luge</h2><p class="route">機張 → 海雲台</p><div class="focusbox"><article class="focus" data-until="720"><div class="stamp">當日重點</div><div class="bigtime">上午・彈性出發</div><h3>機張 Skyline Luge</h3><span class="pill wait">必去・未購票</span><p>出發前確認營運；兩位孩子都以成人共乘規劃。</p></article></div><div class="sectiontitle"><h3>當日時間軸</h3><span>點一站看細節</span></div><ol class="timeline"><li><details class="stop"><summary><span class="time">出發前</span><span class="stopname">確認 Luge 營運與交通</span></summary><div class="more">海雲台往機張，搭大眾運輸先查轉乘；若改包車需確認兩張安全座椅。<a class="" href="https://busan.skylineluge.kr/en/visiting-us/open-hours/">查看當日營運</a></div></details></li><li><details class="stop"><summary><span class="time">上午</span><span class="stopname">Skyline Luge Busan</span><span class="pill wait">必去・未購票</span></summary><div class="more">兩位孩子都以和成人共乘規劃，能否搭乘依現場身高及人員判定；強風停駛時保留隔天的膠囊預約。<a class="" href="https://busan.skylineluge.kr/visiting-us/getting-here/">官方交通與停車</a></div></details></li><li><details class="stop"><summary><span class="time">午餐</span><span class="stopname">正海談・樂天 Outlet 東釜山店</span></summary><div class="more">3 樓吃牛肉定食；排隊太久就改同館餐飲區。<a class="" href="https://map.naver.com/p/search/%EC%A0%95%ED%95%B4%EB%8B%B4%20%EB%A1%AF%EB%8D%B0%EC%95%84%EC%9A%B8%EB%A0%9B%20%EB%8F%99%EB%B6%80%EC%82%B0">查看餐廳地圖</a></div></details></li><li><details class="stop"><summary><span class="time">下午</span><span class="stopname">回住宿午睡</span></summary><div class="more">泳池與其他設施的開放及費用未確認，不列入主行程。體力足夠才考慮龍宮寺。</div></details></li><li><details class="stop"><summary><span class="time">建議 17:30–18:00</span><span class="stopname">巨大烤肉吃韓牛</span></summary><div class="more">尚未訂位；先確認分店、兒童椅，孩子可選原味肉和白飯。<a class="" href="https://map.naver.com/p/search/%EA%B1%B0%EB%8C%80%EA%B0%88%EB%B9%84%20%ED%95%B4%EC%9A%B4%EB%8C%80">查看餐廳地圖</a></div></details></li></ol></section><section class="day" id="day-04" data-date="2026-12-27"><p class="eyebrow">DAY 04　／　12.27（日）</p><h2>青沙浦天空膠囊</h2><p class="route">青沙浦 → 尾浦</p><div class="focusbox"><article class="focus" data-until="540"><div class="stamp">當日重點</div><div class="bigtime">08:30–09:00 入場</div><h3>天空膠囊｜青沙浦 → 尾浦</h3><span class="pill yes">已訂・已付</span><p>建議 07:30–07:45 從住宿出發，08:10–08:15 抵站。四人單程。</p><div class="actions"><a class="primary" href="https://place.map.kakao.com/321220117">↗ 導航到青沙浦站</a><button type="button" class="copy" data-copy="부산광역시 해운대구 청사포로 116">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 해운대구 청사포로 116</small></article></div><div class="sectiontitle"><h3>當日時間軸</h3><span>點一站看細節</span></div><ol class="timeline"><li><details class="stop"><summary><span class="time">建議 07:30–07:45</span><span class="stopname">從住宿前往青沙浦站</span></summary><div class="more">前一晚備早餐與電子乘車券；接送未訂，若搭大眾運輸請先確認首班和轉乘。</div></details></li><li><details class="stop"><summary><span class="time">建議 08:10–08:15</span><span class="stopname">到青沙浦站找入口</span></summary><div class="more">預留洗手間及排隊時間。搭車時請出示手機乘車券。<div class="actions"><a class="primary" href="https://place.map.kakao.com/321220117">↗ 導航到青沙浦站</a><button type="button" class="copy" data-copy="부산광역시 해운대구 청사포로 116">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 해운대구 청사포로 116</small></div></details></li><li><details class="stop"><summary><span class="time">08:30–09:00 入場</span><span class="stopname">天空膠囊｜青沙浦 → 尾浦</span><span class="pill yes">已訂・已付</span></summary><div class="more">四人一車、單程，已付 ₩60,000。此為入場區間，並非固定 08:30 發車；車程約 30 分鐘，不含海岸列車票。<div class="actions"><a class="primary" href="https://place.map.kakao.com/321220117">↗ 導航到青沙浦站</a><button type="button" class="copy" data-copy="부산광역시 해운대구 청사포로 116">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 해운대구 청사포로 116</small></div></details></li><li><details class="stop"><summary><span class="time">抵達尾浦後</span><span class="stopname">可加搭海岸列車至松亭</span><span class="pill opt">可選・未購票</span></summary><div class="more">孩子還想搭且候車不久，再考慮尾浦 → 松亭 → 尾浦，另購適用兩次搭乘的票；也可以直接散步、吃午餐。</div></details></li><li><details class="stop"><summary><span class="time">午餐</span><span class="stopname">尾浦鱈魚湯本店</span></summary><div class="more">鱈魚湯、蛋捲、白飯，請店家不加辣椒。<a class="" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC%20%EB%8B%AC%EB%A7%9E%EC%9D%B4%EA%B8%B862%EB%B2%88%EA%B8%B8%2028">查看尾浦本店地址</a></div></details></li><li><details class="stop"><summary><span class="time">13:00–15:00</span><span class="stopname">回住宿午睡，醒來再買伴手禮</span></summary><div class="more">在海雲台附近完成主要採買，晚上先放進托運行李。</div></details></li><li><details class="stop"><summary><span class="time">建議 17:30–18:00</span><span class="stopname">HAEMAKKI 醬蟹</span></summary><div class="more">尚未訂位；大人吃醬蟹，孩子選全熟不辣餐點。若改搭今晚遊艇，再配合船班調整。<a class="" href="https://map.naver.com/p/search/%ED%95%B4%EB%A7%88%EB%81%BC%20%EA%B0%84%EC%9E%A5%EA%B2%8C%EC%9E%A5">查看餐廳地圖</a></div></details></li></ol></section><section class="day" id="day-05" data-date="2026-12-28"><p class="eyebrow">DAY 05　／　12.28（一）</p><h2>補買與返台</h2><p class="route">海雲台 → 金海機場</p><div class="focusbox"><article class="focus" data-until="570"><div class="stamp">當日重點</div><div class="bigtime">建議 09:30 抵達</div><h3>金海機場國際線</h3><p>先確認接送與路況，別讓最後補買壓縮機場時間。</p></article></div><div class="sectiontitle"><h3>當日時間軸</h3><span>點一站看細節</span></div><ol class="timeline"><li><details class="stop"><summary><span class="time">退房前</span><span class="stopname">早餐與最後補買</span></summary><div class="more">僅在附近店家已開且有餘裕時補買 20–30 分鐘；主要採買已安排在前一天下午。</div></details></li><li><details class="stop"><summary><span class="time">建議 09:30 抵達</span><span class="stopname">前往金海機場國際線</span></summary><div class="more">離店時間依當天車況倒推，接送尚未預約。預留報到、托運及通關時間。<a class="" href="https://map.naver.com/p/search/%EA%B9%80%ED%95%B4%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EA%B5%AD%EC%A0%9C%EC%84%A0%EC%B2%AD%EC%82%AC">開啟國際線航廈地圖</a></div></details></li><li><details class="stop"><summary><span class="time">午餐</span><span class="stopname">機場簡餐</span></summary><div class="more">先完成報到和通關，時間不足就選輕食。</div></details></li><li><details class="stop"><summary><span class="time">12:30 韓國時間</span><span class="stopname">搭 JX901 回桃園</span><span class="pill yes">已訂</span></summary><div class="more">14:15 台灣時間抵達桃園，晚餐返台後自行安排。</div></details></li></ol></section><template id="later-0"><article class="focus" data-until="950"><div class="stamp">當日重點</div><div class="bigtime">14:50 桃園起飛</div><h3>JX902｜桃園 → 釜山</h3><span class="pill yes">已訂</span><p>台灣 14:50 起飛，韓國 17:55 抵達。</p></article><article class="focus" data-until="1075"><div class="stamp">當日重點</div><div class="bigtime">17:55 釜山抵達</div><h3>抵達後前往海雲台入住</h3><p>韓國當地時間。接送尚未預約。</p><div class="actions"><a class="primary" href="https://map.kakao.com/link/to/Haeundae%20Ocean%20Family,35.162105,129.160764">↗ 回住宿</a><button type="button" class="copy" data-copy="부산광역시 해운대구 구남로21번길 6">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 해운대구 구남로21번길 6</small></article></template><template id="later-1"><article class="focus" data-until="1440"><div class="stamp">當日重點</div><div class="bigtime">晚上・船班待定</div><h3>Yacht Holic 聖誕遊艇</h3><span class="pill wait">必去・船班與煙火待確認</span><p>目前沒有已確認的出航時間。集合點以最終船票為準。</p><div class="actions"><a class="primary" href="https://naver.me/xaPgIEGQ">↗ 導航到出航中心</a><button type="button" class="copy" data-copy="부산광역시 수영구 광안해변로54번길 222">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 수영구 광안해변로54번길 222</small></article></template><template id="later-2"><article class="focus" data-until="720"><div class="stamp">當日重點</div><div class="bigtime">上午・彈性出發</div><h3>機張 Skyline Luge</h3><span class="pill wait">必去・未購票</span><p>出發前確認營運；兩位孩子都以成人共乘規劃。</p></article><article class="focus" data-until="1080"><div class="stamp">當日重點</div><div class="bigtime">建議 17:30–18:00</div><h3>巨大烤肉晚餐</h3><p>用餐時段為建議，尚未訂位。</p></article></template><template id="later-3"><article class="focus" data-until="540"><div class="stamp">當日重點</div><div class="bigtime">08:30–09:00 入場</div><h3>天空膠囊｜青沙浦 → 尾浦</h3><span class="pill yes">已訂・已付</span><p>建議 07:30–07:45 從住宿出發，08:10–08:15 抵站。四人單程。</p><div class="actions"><a class="primary" href="https://place.map.kakao.com/321220117">↗ 導航到青沙浦站</a><button type="button" class="copy" data-copy="부산광역시 해운대구 청사포로 116">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 해운대구 청사포로 116</small></article><article class="focus" data-until="900"><div class="stamp">當日重點</div><div class="bigtime">13:00–15:00 計畫</div><h3>尾浦午餐後回住宿午睡</h3><p>海岸列車可視孩子體力跳過，午睡後再採買。</p><div class="actions"><a class="primary" href="https://map.kakao.com/link/to/Haeundae%20Ocean%20Family,35.162105,129.160764">↗ 回住宿</a><button type="button" class="copy" data-copy="부산광역시 해운대구 구남로21번길 6">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 해운대구 구남로21번길 6</small></article><article class="focus" data-until="1080"><div class="stamp">當日重點</div><div class="bigtime">建議 17:30–18:00</div><h3>HAEMAKKI 醬蟹</h3><p>晚餐尚未訂位，孩子選全熟餐點。</p></article></template><template id="later-4"><article class="focus" data-until="570"><div class="stamp">當日重點</div><div class="bigtime">建議 09:30 抵達</div><h3>金海機場國際線</h3><p>先確認接送與路況，別讓最後補買壓縮機場時間。</p></article><article class="focus" data-until="750"><div class="stamp">當日重點</div><div class="bigtime">12:30 釜山起飛</div><h3>JX901｜釜山 → 桃園</h3><span class="pill yes">已訂</span><p>韓國 12:30 起飛，台灣 14:15 抵達。</p></article></template>
+<section id="resources"><p class="eyebrow">FIELD NOTES　／　隨身資料</p><h2>旅行備忘</h2><details id="stay"><summary>住宿地址與入住</summary><h3>Haeundae Ocean Family</h3><span class="pill yes">住宿已定</span><p>12/24–28，共四晚。公寓式住宿，備有小廚房與洗衣機。入住 15:00–23:30、退房至 11:00；房型、床位及入住方式以私人訂單為準。</p><div class="actions"><a class="primary" href="https://map.kakao.com/link/to/Haeundae%20Ocean%20Family,35.162105,129.160764">↗ 回住宿</a><button type="button" class="copy" data-copy="부산광역시 해운대구 구남로21번길 6">複製韓文地址</button></div><small class="address" lang="ko">부산광역시 해운대구 구남로21번길 6</small></details><details id="todo"><summary>訂位、交通與天候備案</summary><ul><li><span class="pill yes">住宿已定</span> 保存訂房憑證、確認雙床與入住方式；實付金額待補。</li><li><span class="pill yes">已訂・已付</span> 保存手機乘車券。</li><li><span class="pill wait">必去・船班與煙火待確認</span> 詢問確切碼頭、救生衣與避風座位。</li><li><span class="pill wait">必去・未購票</span> 出門前確認開放與共乘條件。</li><li><span class="pill opt">可選・未購票</span> 當天再決定，不影響膠囊票。</li><li>接送：核對兩張適齡兒童座椅、行李與推車空間。</li><li>餐廳：詢問巨大烤肉、HAEMAKKI 的分店、兒童椅及訂位。</li><li>冬季海邊備防風外套、帽子與手套；天候不佳可選 SEA LIFE、科學館或海雲台商場。</li></ul></details><details id="budget-fold"><summary>全家預算試算｜NT$76,440</summary><section id="budget" aria-labelledby="budget-title">
 <h2 id="budget-title">全家預算試算</h2>
-<div class="card budget-overview"><p class="muted">2 大 2 小・5 天 4 夜｜不含機票・非每人費用</p><p class="budget-total">NT$76,440</p><p>基本旅費 NT$65,440＋伴手禮 NT$5,000＋預備金 NT$6,000</p></div>
+<div class="card budget-overview"><p class="muted">2 大 2 小・5 天 4 夜｜不含機票・全家合計，含可選海岸列車預留額度</p><p class="budget-total">NT$76,440</p><p>基本旅費 NT$65,440＋伴手禮 NT$5,000＋預備金 NT$6,000</p></div>
 <p class="note"><strong>住宿四晚暫以 NT$20,000 計算，非實際訂房價格。</strong><br>Haeundae Ocean Family 實付金額待補；總預算＝住宿實付＋約 NT$56,440（含伴手禮與預備金）。</p>
 <details id="budget-details"><summary>展開預算明細<small>金額單位：新台幣｜2026/10/14 基礎試算＋11/24 登錄膠囊已付款</small></summary>
 <table class="budget-table"><caption>全家四人預算（新台幣）</caption><thead><tr><th scope="col">項目</th><th scope="col">預算</th></tr></thead><tbody>
@@ -139,75 +20,68 @@ body.motion-off .snowfall{display:none}
 <tr><th scope="row">餐飲・咖啡・貝果</th><td>22,000</td></tr>
 <tr><th scope="row">機場來回接送</th><td>6,000</td></tr>
 <tr><th scope="row">市區與機張交通</th><td>8,000</td></tr>
-<tr><th scope="row">Luge・遊艇・海岸列車</th><td>6,500</td></tr>
+<tr><th scope="row">Luge・遊艇・可選海岸列車</th><td>6,500</td></tr>
 <tr><th scope="row">網路・旅平險等</th><td>1,500</td></tr>
 <tr><th scope="row">天空膠囊四人單程（已付 ₩60,000）</th><td>約 1,440</td></tr><tr class="budget-subtotal"><th scope="row">基本旅費小計</th><td>65,440</td></tr>
 <tr><th scope="row">伴手禮</th><td>5,000</td></tr><tr><th scope="row">預備金</th><td>6,000</td></tr>
-</tbody><tfoot><tr><th scope="row">建議準備總額</th><td>76,440</td></tr></tfoot></table>
+</tbody><tfoot><tr><th scope="row">建議準備總額（含可選列車額度）</th><td>76,440</td></tr></tfoot></table>
 <ul class="muted"><li>交通按機場接送＋市區短程接送＋Luge 日預約車估算，非全程租車；兩張適齡安全座椅及費用須向業者確認。</li>
 <li>餐飲含早餐、各日午晚餐、巨大烤肉、HAEMAKKI 醬蟹、10% Coffee 與 All Sunday Bagel。巨大烤肉暫留 NT$7,000–9,000、醬蟹 NT$2,500–3,500，均已包含在餐飲總額內。</li>
-<li>票券預算：Luge 三次（兩位大人＋兩位兒童共乘）、Yacht Holic 夜間／熱門時段、海岸列車兩次搭乘；未套用平台優惠或適用兒童折扣。</li>
+<li>票券預算：Luge 三次（兩位大人＋兩位兒童共乘）、Yacht Holic 夜間／熱門時段、海岸列車可選兩次搭乘；未套用平台優惠或適用兒童折扣。</li>
 <li>暫以 ₩1,000 ≈ NT$24 換算；票券約 NT$6,144–6,576，以 NT$6,500 概算，差額由預備金吸收。實際匯率與節慶報價可能不同。</li>
 <li>天空膠囊已付款 ₩60,000 已另列入總額，沿用本版匯率約 NT$1,440，非信用卡實際台幣帳單金額，請勿重複加計。未含：機票、水族館、額外泳池門票、台灣端機場交通與精品購物。</li>
 <li>除已標示的天空膠囊付款外，其餘金額為預算額度，不代表已付款、完成預約或正式報價；取得住宿實付與交通報價後再更新。</li></ul>
 <p class="muted">本版參考：<a href="https://busan.skylineluge.kr/en/pricing-packages/">Luge 票價</a>・<a href="https://www.bluelinepark.com/eng/fare.do">列車／膠囊票價</a>・<a href="https://www.yachtholic.com/">Yacht Holic</a>・<a href="https://wise.com/kr/currency-converter/krw-to-twd-rate/history">匯率</a>（查核 2026/10/14）。</p>
 </details></section>
-<section id="stay"><h2>住宿與出發前確認</h2><p><strong>Haeundae Ocean Family｜12/24–28，四晚。</strong><br>地址：6 Gunam-ro 21beon-gil, Haeundae-gu, Busan。公寓式住宿，Booking 資料顯示距海雲台海灘約 5 分鐘、海雲台站約 300 公尺；提供小廚房、洗衣機、家庭房與付費停車。入住 15:00–23:30、退房至 11:00，需事先告知預計抵達時間。</p>
-<p class="note"><strong>這間是公寓式住宿，不是傳統飯店。</strong>優點是房內有洗衣機與簡易廚房，對 2 大 2 小的家庭旅行很實用；但沒有 Paradise 那類飯店親子設施與大型早餐自助餐。</p>
-<details><summary>住宿重點<small>親子旅行實用資訊</small></summary><ul>
-<li>位置：海雲台海灘約 5 分鐘步行，海雲台站約 300 公尺，Gunam-ro 餐廳與商店很多。</li>
-<li>房型：Booking 顯示多數家庭房可住 4–5 人，常見配置為 1 張雙人床＋1 張加大雙人床＋沙發床；以實際訂單房型為準。</li>
-<li>房內：簡易廚房、洗衣機、陽台／露台、Wi‑Fi，適合孩子衣物清洗與簡單早餐。</li>
-<li>停車：有付費私人停車；若自駕，出發前確認車位預約與費用。</li>
-<li>入住 15:00–23:30、退房 11:00 前；住宿方要求事先告知抵達時間。</li>
-</ul></details>
-<details id="todo"><summary>待辦與天候備案<small>訂房、接送、餐廳、票券與保暖</small></summary><ul>
-<li>保存 Haeundae Ocean Family 訂單，確認實際房型、床型、取消條款、入住方式及預計抵達時間。</li>
-<li>決定接送／自駕，確認兩張適齡安全座椅及行李容量；一般叫車不預設有座椅。</li>
-<li>詢位：12/26 巨大烤肉、12/27 HAEMAKKI 醬蟹；12/24 入住後在 Gunam-ro／海雲台站步行圈簡單用餐。</li>
-<li>優先預約三大必去：12/26 Luge 共乘票、12/27 海岸列車尾浦—松亭來回（另購）；天空膠囊已訂 12/27 08:30–09:00 青沙浦出發，四人單程 ₩60,000，保存手機券；12/25 Yacht Holic 含煙火夜間班次；確認班次、推車規則、幼兒救生衣與避風空間。</li>
-<li>核對 2026 聖誕活動公告、採買店家營業時間及航空公司最新通知。</li>
-<li>12 月釜山平均最高約 10.4°C／最低約 2°C，非當日預報。備防風外套、帽子、手套及推車保暖，出發前查看天氣。</li>
-<li>室內備案：SEA LIFE、國立釜山科學館、海雲台商場與咖啡店；住宿適合中午回房午睡，行程不排滿。</li>
-</ul></details>
-<details><summary>聖誕候選的往年紀錄<small>不是 2026 年 12 月已確認展期</small></summary><ul><li>電影殿堂聖誕村：上季 2025/11/27–12/25，故先保留本趟 12/25。</li><li>海雲台光之慶典：上季 2025/11/29–2026/1/18，順路短逛候選。</li><li>光復路燈樹節：上季 2025/12/5–2026/2/22，暫不特別跨區前往。</li></ul></details>
-<details id="sources"><summary>查證來源<small>設施 10/06・列車與遊艇 10/07 查核</small></summary><p class="muted">設施與活動資料查核：2026/10/06。後續公告可能調整，訂房及出發前再次確認。</p><ul>
-<li><a href="https://www.busanparadisehotel.co.kr/front/facility/spaparapool?language=EN">Paradise 戶外溫水泳池：時段與休館規則</a></li>
-<li><a href="https://www.busanparadisehotel.co.kr/front/facility/spaparacimer?language=EN">Paradise Cimer：兒童區冬季關閉</a></li>
-<li><a href="https://www.busanparadisehotel.co.kr/front/facility/kidsList?F_CATE3=KIDS_LOUNGE">Paradise HABA 室內遊戲區</a></li>
-<li><a href="https://www.busanparadisehotel.co.kr/front/facility/kidsList?language=EN">Paradise BMW 兒童活動資格</a></li>
-<li><a href="https://busan.skylineluge.kr/en/visiting-us/faqs/">Skyline Luge：共乘、身高與天候規定</a></li>
-<li><a href="https://www.bluelinepark.com/eng/beachTramTime.do">海岸列車官方營運資訊</a>、<a href="https://www.bluelinepark.com/eng/information.do">票券使用說明</a>：目前冬季列車營運 09:00–19:00，實際班次以預約及當日公告為準（10/07 查核）。</li>
-<li><a href="https://www.yachtholic.com/index.html">Yacht Holic 官方：碼頭、航程與報到規則</a>；<a href="https://www.pelago.com/en-SG/activity/pttbpypyz-yacht-holic-busan-yacht-public-tour-gwangan-ri-haeundae-south-korea-busan/">2026 年 10 月起夜間煙火方案</a>（10/07 查核；12/25 班次與聖誕煙火待確認）。</li>
-<li><a href="https://www.visitbusan.net/zht/index.do?lang_cd=cnb&amp;menuCd=DOM_000000602002001000&amp;uc_seq=2617">Visit Busan：上一季聖誕活動紀錄</a></li>
-<li><a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140636">韓國觀光公社：氣候平均資料</a></li>
-<li><a href="https://www.visitsealife.com/busan/en/what-s-inside/experiences/glass-bottom-boat/">SEA LIFE：透明底船身高限制</a></li>
-<li><a href="https://app.passorder.co.kr/normal/d18daa38-35c3-444a-b136-aef7d43467b4">10% Coffee 海雲台站店：分店與地址（PassOrder，查核 2026/10/07；聖誕營業待確認）</a></li><li><a href="https://map.naver.com/p/search/%EC%98%AC%EC%84%A0%EB%8D%B0%EC%9D%B4%20%EA%B4%91%EC%95%88%EC%A0%90">All Sunday Bagel 廣安店：廣安里海灘旁，現行公開資料約 08:00–22:00；熱門品項可能售完，12/25 實際營業待確認（查核 2026/10/07）。</a></li></ul><ul><li><a href="https://www.busanparadisehotel.co.kr/front/facility/dinebuffet.?language=KO">ON THE PLATE 官方資訊</a></li><li><a href="https://www.tabling.co.kr/restaurant/15745">HAEMAKKI 餐廳資料（Tabling）</a>、<a href="https://polle.com/place/58R2zO/%ED%95%B4%EB%A7%88%EB%81%BC%20%EA%B0%84%EC%9E%A5%EA%B2%8C%EC%9E%A5">熟食菜單參考（Polle）</a>；<a href="https://www.busanparadisehotel.co.kr/front/facility/dinerestaurants?language=EN">LA SCALA 備案官方資訊</a></li><li><a href="https://www.shinsegae.com/store/restaurant.do?storeCd=SC00008">新世界餐廳名錄</a></li><li>地方餐廳資料（第三方）：<a href="https://www.diningcode.com/profile.php?rid=a5fme3XwE9cS">密陽</a>、<a href="https://www.diningcode.com/profile.php?rid=XTGoaTcfqtEQ">正海談</a>、<a href="https://www.diningcode.com/profile.php?rid=4aUr9YpiuuvQ">巨大烤肉</a>、<a href="https://www.diningcode.com/profile.php?rid=uGINIfKUAxix">尾浦鱈魚湯</a>。</li></ul></details>
-</section><footer>釜山親子旅行・更新 2026/11/24<br>日期、航班與住宿已確認；12/27 天空膠囊已訂已付，其餘餐廳、交通及票券依各項標示確認。韓國比台灣快 1 小時。</footer></main>
-<a class="back-to-top" href="#top" aria-label="回到頁首">↑ TOP</a>
-<script>
-const days = [...document.querySelectorAll('details.day')];
-const toggle = document.getElementById('toggle-days');
-function sync(){toggle.textContent=days.every(d=>d.open)?'全部收合':'全部展開';}
-toggle.addEventListener('click',()=>{const open=!days.every(d=>d.open);days.forEach(d=>d.open=open);sync();});
-days.forEach(d=>d.addEventListener('toggle',sync));
-function reveal(){const el=document.getElementById(location.hash.slice(1));if(el?.tagName==='DETAILS')el.open=true;}
-window.addEventListener('hashchange',reveal);reveal();
-let printState;
-window.addEventListener('beforeprint',()=>{printState=days.map(d=>d.open);days.forEach(d=>d.open=true);});
-window.addEventListener('afterprint',()=>{if(printState)days.forEach((d,i)=>d.open=printState[i]);});
-
-const motionButton=document.getElementById('motion-toggle');
-const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
-let motionEnabled=!reducedMotion.matches;
-function updateMotion(){
- document.body.classList.toggle('motion-off',!motionEnabled);
- motionButton.setAttribute('aria-pressed',String(motionEnabled));
- motionButton.textContent=motionEnabled?'暫停動畫':'開啟動畫';
- if(reducedMotion.matches){motionEnabled=false;document.body.classList.add('motion-off');motionButton.setAttribute('aria-pressed','false');motionButton.disabled=true;motionButton.textContent='已依系統設定停用動畫';}
- else motionButton.disabled=false;
+</details><details id="sources"><summary>地點與營運資訊來源</summary><ul><li><a class="" href="https://www.bluelinepark.com/eng/tourFacilityView.do?idx=65">青沙浦站官方位置</a></li><li><a class="" href="https://yachtholic.com/contact.html">Yacht Holic 聯絡與集合資訊</a></li><li><a class="" href="https://gwanganli.imweb.me/">廣安里出航中心位置</a></li><li><a class="" href="https://www.booking.com/hotel/kr/beachfront-room-by-arbol-opeunteraseukape.html">住宿地址與房型</a></li><li><a class="" href="https://m.ticket.yes24.com/Notice/Detail.aspx?bid=18725">聖誕市集公告</a></li><li><a class="" href="https://busan.skylineluge.kr/en/visiting-us/faqs/">Luge 共乘條件與天候規則</a></li><li><a class="" href="https://www.bluelinepark.com/eng/beachTramTime.do">海岸列車班次</a></li></ul></details></section></main><footer><span>BUSAN　✦　2026.12</span><span>更新 12/08 · 除航班特別標示，採韓國時間</span><button id="motion" type="button" hidden>暫停動畫</button></footer><a class="top" href="#top" hidden>↑ TOP</a><div id="notice" role="status" aria-live="polite"></div><script>const all=q=>Array.from(document.querySelectorAll(q)),days=all('.day'),tabs=all('[data-pick]'),overview=document.querySelector('#overview'),todayLink=document.querySelector('#today');
+const clock=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function seoul(now=new Date()){
+ const v=Object.fromEntries(clock.formatToParts(now).map(x=>[x.type,x.value]));
+ return {date:v.year+'-'+v.month+'-'+v.day,minute:Number(v.hour)*60+Number(v.minute)};
 }
-motionButton.addEventListener('click',()=>{motionEnabled=!motionEnabled;updateMotion();});
-reducedMotion.addEventListener('change',()=>{motionEnabled=!reducedMotion.matches;updateMotion();});
-updateMotion();
+function projection(hash,now){
+ const active=days.findIndex(d=>d.dataset.date===now.date);
+ const requested=days.findIndex(d=>'#'+d.id===hash);
+ const selected=requested>=0?requested:hash==='#overview'?-1:active;
+ return {active,selected};
+}
+function refresh(){
+ const now=seoul(),{active,selected}=projection(location.hash,now);
+ todayLink.textContent=active<0?'五日總覽':'今天';todayLink.href=active<0?'#overview':'#'+days[active].id;
+ overview.hidden=selected!==-1;
+ days.forEach((d,i)=>{
+ d.hidden=i!==selected;
+ tabs[i].toggleAttribute('aria-current',i===selected);
+ if(i===selected)tabs[i].setAttribute('aria-current','date');
+ if(i!==selected)return;
+ const items=Array.from(document.querySelector('#later-'+i).content.children);
+ const card=i===active?items.find(c=>Number(c.dataset.until)>=now.minute):items[0];
+ const key=d.id+':'+(card?card.dataset.until:'done')+':'+(i===active);
+ const box=d.querySelector('.focusbox');if(box.dataset.key===key)return;
+ box.dataset.key=key;
+ if(card){const copy=card.cloneNode(true);copy.querySelector('.stamp').textContent=i===active?'今天接下來的重點':'當日重點';box.replaceChildren(copy);}
+ else{const el=document.createElement('article');el.className='focus';el.textContent='今天已無後續列出的重點時段，可查看下方時間軸。';box.replaceChildren(el);}
+ });
+}
+function navigate(scroll){
+ refresh();const id=location.hash.slice(1),target=document.getElementById(id);
+ if(!target)return;
+ for(let el=target;el;el=el.parentElement)if(el.tagName==='DETAILS')el.open=true;
+ if(scroll)target.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',()=>navigate(true));
+document.addEventListener('click',async e=>{
+ const same=e.target.closest('a[href^="#"]');if(same&&same.hash===location.hash)navigate(true);
+ const btn=e.target.closest('[data-copy]');if(!btn)return;
+ let ok=false;try{await navigator.clipboard.writeText(btn.dataset.copy);ok=true;}catch{
+ const t=document.createElement('textarea');t.value=btn.dataset.copy;t.style.position='fixed';t.style.top='0';document.body.append(t);t.select();try{ok=document.execCommand('copy');}catch{}t.remove();btn.focus();}
+ const notice=document.querySelector('#notice');notice.textContent=ok?'已複製韓文地址':'請長按畫面上的韓文地址複製';clearTimeout(notice._timer);notice._timer=setTimeout(()=>notice.textContent='',3000);
+});
+const topLink=document.querySelector('.top');const topState=()=>{topLink.hidden=window.scrollY<240};window.addEventListener('scroll',topState,{passive:true});topState();
+const motion=document.querySelector('#motion'),pref=matchMedia('(prefers-reduced-motion:reduce)');let paused=false;
+try{paused=localStorage.getItem('busan-quiet')==='1'}catch{}
+function applyMotion(){const off=pref.matches||paused;motion.hidden=false;motion.disabled=pref.matches;motion.setAttribute('aria-pressed',String(off));motion.textContent=pref.matches?'已依系統停用動畫':paused?'開啟飄雪':'暫停飄雪';document.body.classList.toggle('quiet',off)}
+motion.onclick=()=>{paused=!paused;try{localStorage.setItem('busan-quiet',paused?'1':'0')}catch{}applyMotion()};pref.addEventListener('change',applyMotion);applyMotion();
+let opened=[];window.addEventListener('beforeprint',()=>{opened=all('details:not([open])');opened.forEach(e=>e.open=true)});window.addEventListener('afterprint',()=>opened.forEach(e=>e.open=false));
+navigate(!!location.hash);setInterval(refresh,30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 </script></body></html>
